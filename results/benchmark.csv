@@ -1,0 +1,16 @@
+dataset,seed,race_winner,race_test,race_fits,race_seconds,baseline_test,full_winner,full_test,full_fits,full_seconds
+Breast cancer (classes),0,Support vector machine,0.9484,166,15.0773,0.5000,Support vector machine,0.9484,180,15.4629
+Breast cancer (classes),1,Support vector machine,0.9623,159,13.4219,0.5000,Support vector machine,0.9623,180,15.6129
+Breast cancer (classes),2,Support vector machine,0.9623,154,14.8612,0.5000,Support vector machine,0.9623,180,15.6470
+Breast cancer (classes),3,Support vector machine,0.9554,122,10.1528,0.5000,Support vector machine,0.9554,180,15.3359
+Breast cancer (classes),4,Support vector machine,0.9504,169,15.4187,0.5000,Support vector machine,0.9504,180,15.5146
+Wine (3 classes),0,Random forest,1.0000,165,10.8797,0.3333,Random forest,1.0000,180,11.3709
+Wine (3 classes),1,Random forest,1.0000,166,10.1538,0.3333,Random forest,1.0000,180,11.0623
+Wine (3 classes),2,Support vector machine,1.0000,166,10.5139,0.3333,Support vector machine,1.0000,180,11.0354
+Wine (3 classes),3,Random forest,1.0000,166,10.6460,0.3333,Random forest,1.0000,180,10.8316
+Wine (3 classes),4,Random forest,1.0000,151,10.8269,0.3333,Random forest,1.0000,180,11.1372
+Diabetes (number),0,Bayesian ridge,0.3322,157,4.2285,-0.0013,Bayesian ridge,0.3322,180,8.0087
+Diabetes (number),1,Bayesian ridge,0.4318,165,7.9005,-0.0072,Bayesian ridge,0.4318,180,7.8171
+Diabetes (number),2,Linear regression,0.4399,170,7.9722,-0.0125,Linear regression,0.4399,180,7.9329
+Diabetes (number),3,Bayesian ridge,0.4183,166,7.8192,-0.0093,Bayesian ridge,0.4183,180,7.8239
+Diabetes (number),4,Linear regression,0.4611,165,7.3807,-0.0011,Linear regression,0.4611,180,7.3849
