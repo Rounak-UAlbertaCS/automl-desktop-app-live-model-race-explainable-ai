@@ -1,12 +1,12 @@
 # AutoML Desktop App: a live model race that explains its winner
 
 Open a CSV file, choose a column and press Start. Eight models compete in front of you, **weak models are dropped as soon as the
-statistics are clear**, and Shapley values show why the winner predicts what it does. No code needed. Built with Python and
-tkinter.
+statistics are clear**, and Shapley values show why the winner predicts what it does. No code needed. Built with Python,
+tkinter and CustomTkinter.
 
-![The live race](assets/live_race.png)
+![Demo: a full race, then the explanation](assets/demo.gif)
 
-*The window after a race. ✕ marks a model that was dropped.*
+*A real run on 569 patients, sped up slightly. The leader is highlighted; a dashed line with ✕ is a model that was dropped.*
 
 ## What makes it different
 
@@ -17,7 +17,13 @@ tkinter.
   against the exact formula.
 - **The final score is honest.** 20% of the rows are locked away before the race and used once.
 
+![Final ranking after a race](assets/live_race.png)
+
+*Every line carries its own name, and the ranking says which gaps are real.*
+
 ![Shapley values of the winner](assets/shapley.png)
+
+*The columns that move the winner's prediction most, measured on rows it never saw.*
 
 ## Does dropping models early change the answer?
 

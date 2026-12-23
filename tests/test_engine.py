@@ -118,3 +118,11 @@ def test_samples_load():
     for make in SAMPLES.values():
         data, target = make()
         assert target in data and len(data) > 100
+
+
+def test_line_names_do_not_overlap_and_keep_their_order():
+    from automl_studio.app import spread
+    heights = [0.95, 0.951, 0.952, 0.90, 0.95]
+    moved = spread(heights, 0.01)
+    assert np.diff(np.sort(moved)).min() > 0.0099
+    assert moved[3] == 0.90 and moved[0] < moved[1] < moved[2]
